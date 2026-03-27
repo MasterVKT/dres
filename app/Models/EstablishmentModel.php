@@ -1,0 +1,1 @@
+<?php namespace App\Models; use CodeIgniter\Model; class EstablishmentModel extends Model { protected $table = 'establishments'; protected $primaryKey = 'id'; protected $allowedFields = ['nom','type','departement','latitude','longitude','effectif','contact']; }

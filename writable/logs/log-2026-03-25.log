@@ -1,0 +1,110 @@
+ERROR - 2026-03-25 17:50:54 --> Error connecting to the database: mysqli_sql_exception: Aucune connexion n’a pu être établie car l’ordinateur cible l’a expressément refusée in F:\PROJETS\DRES\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 F:\PROJETS\DRES\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', 'root', Object(SensitiveParameterValue), 'dres_littoral', 3306, '', 0)
+#1 F:\PROJETS\DRES\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 F:\PROJETS\DRES\system\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+#3 F:\PROJETS\DRES\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 F:\PROJETS\DRES\system\Model.php(193): CodeIgniter\Database\BaseBuilder->get()
+#5 F:\PROJETS\DRES\system\BaseModel.php(614): CodeIgniter\Model->doFind(true, 'key_figures_est...')
+#6 F:\PROJETS\DRES\app\Models\SettingModel.php(24): CodeIgniter\BaseModel->find('key_figures_est...')
+#7 F:\PROJETS\DRES\app\Controllers\Home.php(100): App\Models\SettingModel->getValue('key_figures_est...')
+#8 F:\PROJETS\DRES\system\CodeIgniter.php(951): App\Controllers\Home->index()
+#9 F:\PROJETS\DRES\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#10 F:\PROJETS\DRES\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 F:\PROJETS\DRES\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#12 F:\PROJETS\DRES\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#13 F:\PROJETS\DRES\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#14 F:\PROJETS\DRES\system\rewrite.php(44): require_once('F:\\PROJETS\\DRES...')
+#15 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Aucune connexion n’a pu être établie car l’ordinateur cible l’a expressément refusée in F:\PROJETS\DRES\system\Database\MySQLi\Connection.php:231
+Stack trace:
+#0 F:\PROJETS\DRES\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 F:\PROJETS\DRES\system\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+#2 F:\PROJETS\DRES\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#3 F:\PROJETS\DRES\system\Model.php(193): CodeIgniter\Database\BaseBuilder->get()
+#4 F:\PROJETS\DRES\system\BaseModel.php(614): CodeIgniter\Model->doFind(true, 'key_figures_est...')
+#5 F:\PROJETS\DRES\app\Models\SettingModel.php(24): CodeIgniter\BaseModel->find('key_figures_est...')
+#6 F:\PROJETS\DRES\app\Controllers\Home.php(100): App\Models\SettingModel->getValue('key_figures_est...')
+#7 F:\PROJETS\DRES\system\CodeIgniter.php(951): App\Controllers\Home->index()
+#8 F:\PROJETS\DRES\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#9 F:\PROJETS\DRES\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 F:\PROJETS\DRES\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#11 F:\PROJETS\DRES\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#12 F:\PROJETS\DRES\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#13 F:\PROJETS\DRES\system\rewrite.php(44): require_once('F:\\PROJETS\\DRES...')
+#14 {main}
+CRITICAL - 2026-03-25 17:50:54 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: Aucune connexion n’a pu être établie car l’ordinateur cible l’a expressément refusée
+[Method: GET, Route: /]
+in SYSTEMPATH\Database\BaseConnection.php on line 465.
+ 1 SYSTEMPATH\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `settings`
+WHERE `settings`.`key_name` = :settings.key_name:', [...], false)
+ 3 SYSTEMPATH\Model.php(193): CodeIgniter\Database\BaseBuilder->get()
+ 4 SYSTEMPATH\BaseModel.php(614): CodeIgniter\Model->doFind(true, 'key_figures_establishments')
+ 5 APPPATH\Models\SettingModel.php(24): CodeIgniter\BaseModel->find('key_figures_establishments')
+ 6 APPPATH\Controllers\Home.php(100): App\Models\SettingModel->getValue('key_figures_establishments')
+ 7 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Home->index()
+ 8 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('F:\\PROJETS\\DRES\\public\\index.php')
+ERROR - 2026-03-25 17:51:20 --> Error connecting to the database: mysqli_sql_exception: Aucune connexion n’a pu être établie car l’ordinateur cible l’a expressément refusée in F:\PROJETS\DRES\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 F:\PROJETS\DRES\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', 'root', Object(SensitiveParameterValue), 'dres_littoral', 3306, '', 0)
+#1 F:\PROJETS\DRES\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 F:\PROJETS\DRES\system\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+#3 F:\PROJETS\DRES\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 F:\PROJETS\DRES\system\Model.php(193): CodeIgniter\Database\BaseBuilder->get()
+#5 F:\PROJETS\DRES\system\BaseModel.php(614): CodeIgniter\Model->doFind(true, 'key_figures_est...')
+#6 F:\PROJETS\DRES\app\Models\SettingModel.php(24): CodeIgniter\BaseModel->find('key_figures_est...')
+#7 F:\PROJETS\DRES\app\Controllers\Home.php(100): App\Models\SettingModel->getValue('key_figures_est...')
+#8 F:\PROJETS\DRES\system\CodeIgniter.php(951): App\Controllers\Home->index()
+#9 F:\PROJETS\DRES\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#10 F:\PROJETS\DRES\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 F:\PROJETS\DRES\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#12 F:\PROJETS\DRES\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#13 F:\PROJETS\DRES\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#14 F:\PROJETS\DRES\system\rewrite.php(44): require_once('F:\\PROJETS\\DRES...')
+#15 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Aucune connexion n’a pu être établie car l’ordinateur cible l’a expressément refusée in F:\PROJETS\DRES\system\Database\MySQLi\Connection.php:231
+Stack trace:
+#0 F:\PROJETS\DRES\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 F:\PROJETS\DRES\system\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+#2 F:\PROJETS\DRES\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#3 F:\PROJETS\DRES\system\Model.php(193): CodeIgniter\Database\BaseBuilder->get()
+#4 F:\PROJETS\DRES\system\BaseModel.php(614): CodeIgniter\Model->doFind(true, 'key_figures_est...')
+#5 F:\PROJETS\DRES\app\Models\SettingModel.php(24): CodeIgniter\BaseModel->find('key_figures_est...')
+#6 F:\PROJETS\DRES\app\Controllers\Home.php(100): App\Models\SettingModel->getValue('key_figures_est...')
+#7 F:\PROJETS\DRES\system\CodeIgniter.php(951): App\Controllers\Home->index()
+#8 F:\PROJETS\DRES\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#9 F:\PROJETS\DRES\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 F:\PROJETS\DRES\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#11 F:\PROJETS\DRES\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#12 F:\PROJETS\DRES\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#13 F:\PROJETS\DRES\system\rewrite.php(44): require_once('F:\\PROJETS\\DRES...')
+#14 {main}
+CRITICAL - 2026-03-25 17:51:20 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: Aucune connexion n’a pu être établie car l’ordinateur cible l’a expressément refusée
+[Method: GET, Route: /]
+in SYSTEMPATH\Database\BaseConnection.php on line 465.
+ 1 SYSTEMPATH\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `settings`
+WHERE `settings`.`key_name` = :settings.key_name:', [...], false)
+ 3 SYSTEMPATH\Model.php(193): CodeIgniter\Database\BaseBuilder->get()
+ 4 SYSTEMPATH\BaseModel.php(614): CodeIgniter\Model->doFind(true, 'key_figures_establishments')
+ 5 APPPATH\Models\SettingModel.php(24): CodeIgniter\BaseModel->find('key_figures_establishments')
+ 6 APPPATH\Controllers\Home.php(100): App\Models\SettingModel->getValue('key_figures_establishments')
+ 7 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Home->index()
+ 8 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('F:\\PROJETS\\DRES\\public\\index.php')
